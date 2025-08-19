@@ -1,0 +1,5 @@
+Hello My Name is Ferdinand
+I like Python Programming
+I am a student at Power Learn Project
+I also Learn Full Stack Web Development
+I am actively looking for a job
